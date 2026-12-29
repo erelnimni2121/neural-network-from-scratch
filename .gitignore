@@ -1,0 +1,14 @@
+.DS_Store
+.idea/
+.vscode/
+*.iml
+.env
+.env.*
+*.log
+__pycache__/
+
+.venv/
+venv/
+*.pyc
+data/*.mat
+/*.png
